@@ -8,6 +8,18 @@ This repository is built for creators, marketers, founders, product teams, e-com
 
 ---
 
+<!-- CLIPRISE_PRODUCTION_LIBRARY_START -->
+## Turn model comparisons into production decisions
+
+Once you have shortlisted compatible video models, use a small controlled evaluation rather than comparing highlight reels. The Cliprise workflow library provides a reusable scoring method, a cost log and a complete shot-to-edit process. These resources are applicable across compatible generators.
+
+- [Fair video model evaluation](https://github.com/cliprise/cliprise-ai-workflows/blob/main/notes/model-comparisons.md) — Score fidelity, temporal quality, cost and usability; record failures alongside successes.
+- [Cost per accepted output](https://github.com/cliprise/cliprise-ai-workflows/blob/main/notes/cost-per-usable-output.md) — Account for paid retries and rejected clips.
+- [Video production workflow](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/ai-video-workflow.md) — Move from approved reference frames to an edited deliverable.
+
+[Browse the complete creative production library](https://github.com/cliprise/cliprise-ai-workflows).
+<!-- CLIPRISE_PRODUCTION_LIBRARY_END -->
+
 ## Quick links
 
 | Goal | Cliprise resource |
